@@ -1,0 +1,12 @@
+[project]
+name = "portfel-walutowy"
+version = "0.1.0"
+description = "Projekt zaliczeniowy z Programowania Obiektowego — system zarządzania portfelem walutowym"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.15",
+]
